@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-ollama
+langchain-community
+langchain-core
+langchain-text-splitters
+langgraph
+python-dotenv
+tiktoken
+faiss-cpu
+beautifulsoup4
